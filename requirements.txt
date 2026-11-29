@@ -1,0 +1,8 @@
+# core pipeline + eval + tests need only the Python 3.10+ standard library
+fastapi
+uvicorn[standard]
+# optional, enable as you swap in real models
+# faster-whisper        # ASR (Whisper); benchmark vs AI4Bharat / Bhashini
+# qdrant-client, FlagEmbedding   # BGE-M3 embeddings + vector store
+# IndicTransToolkit     # IndicTrans2 translation
+# jiwer, sacrebleu      # WER and translation metrics
